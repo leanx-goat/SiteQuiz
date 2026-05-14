@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — BrainUp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">Brain<span>Up</span></a>
+            <button class="header__burger" id="burgerBtn" aria-label="Меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+            <nav class="header__nav" id="mainNav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="quizzes.html" class="header__link">Викторины</a>
+                <a href="registration.html" class="header__link">Регистрация</a>
+                <a href="account.html" class="header__link header__link--active">Личный кабинет</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="account">
+            <div class="container">
+                <div class="account__header">
+                    <div class="account__avatar" id="accountAvatar">А</div>
+                    <div>
+                        <h2 class="account__greeting" id="accountGreeting">Привет, Алексей!</h2>
+                        <p class="account__email">alexey@example.com</p>
+                    </div>
+                    <button class="logout-btn" id="logoutBtn" style="margin-left: auto;">Выйти</button>
+                </div>
+
+                <div class="account__tabs">
+                    <button class="account__tab account__tab--active" data-tab="history">История</button>
+                    <button class="account__tab" data-tab="profile">Профиль</button>
+                    <button class="account__tab" data-tab="rating">Рейтинг</button>
+                </div>
+
+                <!-- Панель История -->
+                <div class="account__panel account__panel--active" id="panelHistory">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Викторина</th>
+                                <th>Дата</th>
+                                <th>Результат</th>
+                                <th>Баллы</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Мировое кино</td>
+                                <td>12.05.2025</td>
+                                <td>18/20</td>
+                                <td class="history-table__score">90</td>
+                            </tr>
+                            <tr>
+                                <td>История России</td>
+                                <td>08.05.2025</td>
+                                <td>14/20</td>
+                                <td class="history-table__score">70</td>
+                            </tr>
+                            <tr>
+                                <td>Музыка 2000-х</td>
+                                <td>01.05.2025</td>
+                                <td>19/20</td>
+                                <td class="history-table__score">95</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Панель Профиль -->
+                <div class="account__panel" id="panelProfile">
+                    <form class="auth-form" style="max-width: 100%; box-shadow: none; border: none; padding: 0;">
+                        <div class="form-group">
+                            <label class="form-group__label" for="profileName">ФИО</label>
+                            <input type="text" class="form-group__input" id="profileName" value="Алексей Смирнов">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-group__label" for="profileEmail">Email</label>
+                            <input type="email" class="form-group__input" id="profileEmail" value="alexey@example.com">
+                        </div>
+                        <button type="button" class="form__btn" style="width: auto; padding: 10px 28px;">Сохранить изменения</button>
+                    </form>
+                </div>
+
+                <!-- Панель Рейтинг -->
+                <div class="account__panel" id="panelRating">
+                    <table class="rating-table">
+                        <thead>
+                            <tr>
+                                <th>Место</th>
+                                <th>Игрок</th>
+                                <th>Баллы</th>
+                                <th>Тестов</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="rating-table__rank">1</td>
+                                <td>Марина К.</td>
+                                <td>1240</td>
+                                <td>18</td>
+                            </tr>
+                            <tr>
+                                <td class="rating-table__rank">2</td>
+                                <td>Дмитрий В.</td>
+                                <td>1105</td>
+                                <td>15</td>
+                            </tr>
+                            <tr style="background: var(--color-surface-light);">
+                                <td class="rating-table__rank">3</td>
+                                <td>Алексей С. (вы)</td>
+                                <td>980</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td class="rating-table__rank">4</td>
+                                <td>Ольга Р.</td>
+                                <td>870</td>
+                                <td>10</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div style="min-width: 200px;">
+    <h4 class="footer__logo">Brain<span>Up</span></h4>
+    <p class="footer__text">Платформа тематических квизов.</p>
+            </div>
+                <div><h4 class="footer__col-title">Навигация</h4><a href="index.html" class="footer__link">Главная</a><a href="quizzes.html" class="footer__link">Викторины</a></div>
+                <div><h4 class="footer__col-title">Контакты</h4><a href="mailto:hello@brainup.local" class="footer__link">hello@brainup.local</a>
+                <a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a></div>
+            </div>
+            <div class="footer__bottom">&copy; 2026 BrainUp. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
